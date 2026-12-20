@@ -1,4 +1,4 @@
-%%\ analyze_bench_latex.m — Publication-grade LaTeX figure & metrics from bench.txt
+%% analyze_benchmark.m - error metrics and three-panel figure from a bench log (bench.txt)
 clear; clc; close all;
 
 filename = 'bench.txt';
