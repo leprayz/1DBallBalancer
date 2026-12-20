@@ -1,8 +1,10 @@
 # 1D Ball Balancer (V1)
 
+![Turntable](docs/images/orbit.gif)
+
 A ball balancer with a servo, a time-of-flight sensor and an ESP32-S3. My first mechatronics project. The next version is in a separate repository.
 
-![Rig](docs/images/photo.jpg)
+![CAD model (left) and built rig (right)](docs/images/cad_vs_real.png)
 
 ## What it does
 
