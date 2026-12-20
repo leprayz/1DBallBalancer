@@ -1,7 +1,7 @@
 %% analyze_benchmark.m - error metrics and three-panel figure from a bench log (bench.txt)
 clear; clc; close all;
 
-filename = 'bench.txt';
+filename = fullfile(fileparts(mfilename('fullpath')), '..', 'data', 'bench_run1.csv');
 
 if ~isfile(filename)
     error('File "%s" not found in current folder: %s', filename, pwd);
@@ -202,9 +202,9 @@ xticklabels(ax1, {});
 xticklabels(ax2, {});
 
 % 6. Export vector PDF + 600 DPI PNG
-exportgraphics(fig, 'bench_latex.pdf', 'ContentType', 'vector', 'BackgroundColor', 'white');
-exportgraphics(fig, 'bench_latex.png', 'Resolution', 600, 'BackgroundColor', 'white');
-fprintf('Exported: bench_latex.pdf (vector) and bench_latex.png (600 DPI)\n');
+exportgraphics(fig, 'bench_matlab.pdf', 'ContentType', 'vector', 'BackgroundColor', 'white');
+exportgraphics(fig, 'bench_matlab.png', 'Resolution', 600, 'BackgroundColor', 'white');
+fprintf('Exported: bench_matlab.pdf (vector) and bench_matlab.png (600 DPI)\n');
 
 %[appendix]{"version":"1.0"}
 %---
