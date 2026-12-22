@@ -15,7 +15,7 @@ Built by **Robert Kruckenhauser** · [LinkedIn](https://www.linkedin.com/in/robe
 
 <img src="docs/images/photo.jpg" alt="The finished balancer: green ball on a blue printed rail, servo, push rod and ESP32-S3 on a breadboard" width="900">
 
-[Results](#results) · [How it works](#how-it-works) · [What's inside](#whats-inside) · [Mechanics](#mechanics) · [Build it](#build-it)
+[Results](#results) · [How it works](#how-it-works) · [What's inside](#whats-inside) · [Mechanics](#mechanics)
 
 **The next version is here: [1D Ball Balancer V2](https://github.com/leprayz/1DBallBalancerV2)**
 
@@ -68,18 +68,9 @@ A distance sensor at the end of the rail sees the ball. A Kalman filter with a r
 
 <img src="docs/images/orbit.gif" alt="Turning 3D model of the balancer" width="900">
 
-The servo tilts the beam through a lever and a push rod, which keeps side loads off its gearbox. The beam turns on a 608 bearing, and the curved rail keeps the ball in front of the sensor.
+The servo tilts the beam through a lever and a push rod, which keeps side loads off its gearbox. The beam turns on a 608 bearing, and the curved rail keeps the ball in front of the sensor. Parts and wiring are in the [hardware notes](docs/hardware.md).
 
 <img src="docs/images/cad_linkage.png" alt="3D model from the back with servo, lever and push rod" width="900">
-
-## Build it
-
-1. **Get the parts and wire them:** [hardware guide](docs/hardware.md)
-2. **Flash:** [`Ballbalancer.ino`](firmware/Ballbalancer/Ballbalancer.ino) with the Arduino IDE (libraries: ESP32Servo, Adafruit_VL53L0X)
-3. **Calibrate and balance:** serial monitor at 115200 baud, then `cal`, `level`, `ff`
-4. **Move the ball:** `sp 20` sets the target in cm, all commands are in the [firmware guide](docs/firmware.md#serial-commands-115200-baud)
-
-The CAD and STL files of this version are not in the repository.
 
 ## License
 
