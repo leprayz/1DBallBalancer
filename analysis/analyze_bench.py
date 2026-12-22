@@ -2,7 +2,7 @@
 
 Usage:  python analysis/analyze_bench.py [data/bench_run1.csv]
 Needs:  numpy, matplotlib
-Output: docs/images/bench_*.png and a printed summary (copied into README.md)
+Output: docs/images/bench_*.png and a printed summary (copied into docs/results.md)
 """
 import sys
 from pathlib import Path

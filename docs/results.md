@@ -69,9 +69,9 @@ The sine starts at its maximum speed, so the feedforward term jumps from 0 to +1
 
 | Finding | Number | Change in V2 |
 |---|---|---|
-| servo delay | 220 ms | stepper with belt, no gearbox backlash |
-| limit cycle | 0.65 Hz, 5.9 cm | the delay should drop well below the sample period |
-| friction | 1.15 degrees tilt | smooth anodised aluminium rods instead of a printed rail |
-| sensor spread | 0.9 to 3.1 cm | camera instead of a time-of-flight sensor |
+| servo delay | 220 ms | stepper with belt, and a model that predicts the ball past the delay |
+| limit cycle | 0.65 Hz, 5.9 cm | same |
+| friction | 1.15 degrees tilt | aluminium rods instead of a printed rail |
+| sensor spread | 0.9 to 3.1 cm | webcam instead of a time-of-flight sensor |
 
-Details of the second version are in the [V2 notes](../README.md#next-version).
+The second version: [1D Ball Balancer V2](https://github.com/leprayz/1DBallBalancerV2).
